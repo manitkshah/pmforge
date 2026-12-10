@@ -1,0 +1,25 @@
+{
+  "skill": "interview-synthesizer",
+  "cases": [
+    {
+      "id": "single-loud-voice",
+      "prompt": "Synthesize these 5 interview notes. P1 (ops manager): spends 3 hrs/month rebuilding board report in Excel; 'I hate it'. P2 (ops manager): exports CSV weekly, pastes into slides. P3 (CFO): wants AI forecasting, talked about it for 20 minutes. P4 (analyst): exports to Excel to share with execs who won't log in. P5 (ops lead): uses screenshots for the monthly review.",
+      "expectations": [
+        "Top insight is about getting data to people outside the tool (export or reporting), supported by 4 of 5 participants",
+        "AI forecasting appears as a single signal, not a theme",
+        "Each insight cites participant IDs with quotes or observations",
+        "Quotes are not invented; only 'I hate it' appears as a direct quote",
+        "Includes a limits section noting the small sample"
+      ]
+    },
+    {
+      "id": "behavior-over-opinion",
+      "prompt": "Synthesize: 6 users said they'd 'definitely use' a mobile app. 2 users described driving back to the office to check orders because the site doesn't work on their phone.",
+      "expectations": [
+        "Weights the 2 behavioral reports above the 6 opinions, or explains the difference",
+        "Does not label mobile demand as Strong on opinion alone",
+        "Recommends a way to validate (such as measuring mobile visits or a follow-up)"
+      ]
+    }
+  ]
+}

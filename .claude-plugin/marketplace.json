@@ -1,0 +1,11 @@
+{
+  "name": "pmforge",
+  "owner": {"name": "Manit Shah"},
+  "plugins": [
+    {
+      "name": "pmforge",
+      "source": "./",
+      "description": "Agent skills for product managers: PRDs, launch and agent readiness reviews, interview synthesis, metrics reviews, sizing, prioritization, competitive teardowns, AI specs, exec updates and pre-mortems."
+    }
+  ]
+}

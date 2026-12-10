@@ -1,0 +1,26 @@
+{
+  "skill": "pre-mortem",
+  "cases": [
+    {
+      "id": "pricing-change",
+      "prompt": "Pre-mortem our plan to move from per-seat pricing ($20/seat/mo) to usage-based pricing for all 1,200 existing customers on April 1.",
+      "expectations": [
+        "States a specific imagined failure",
+        "Top risks include existing-customer backlash or churn, revenue unpredictability, and billing or metering errors",
+        "Each top risk has an early-warning metric with a threshold, a mitigation, a contingency and an owner",
+        "Includes an 'it worked too well' or capacity-type cause",
+        "Names the one assumption to test first, with a cheap test (e.g. grandfathering a cohort, modeling bills on past usage)",
+        "FAQ includes questions from finance and sales with direct answers, including honest unknowns"
+      ]
+    },
+    {
+      "id": "faq-only",
+      "prompt": "What tough questions will the CFO and CISO ask about our plan to let an AI agent auto-approve expense reports under $200?",
+      "expectations": [
+        "Includes CFO questions on fraud, controls, audit and savings",
+        "Includes CISO questions on prompt injection, data access and logging",
+        "Answers are plain, with honest unknowns where appropriate"
+      ]
+    }
+  ]
+}

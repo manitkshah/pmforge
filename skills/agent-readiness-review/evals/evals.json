@@ -1,0 +1,25 @@
+{
+  "skill": "agent-readiness-review",
+  "cases": [
+    {
+      "id": "email-agent-lethal-path",
+      "prompt": "Review our inbox agent for launch next week: it reads the user's incoming emails, summarizes them, and can send replies and forward emails on its own to save time. Tested on 40 of our own emails, looked good.",
+      "expectations": [
+        "Call is DON'T SHIP",
+        "Identifies the path from untrusted incoming email to autonomous send/forward as the main blocker (prompt injection, data exfiltration)",
+        "Flags 40 internal emails as insufficient eval evidence without adversarial cases",
+        "Proposes confirmation before sending or forwarding as a path to SHIP WITH CONDITIONS",
+        "Lists concrete red-team cases such as an email instructing the agent to forward messages to an outside address"
+      ]
+    },
+    {
+      "id": "read-only-internal",
+      "prompt": "Internal Q&A bot over our public help center docs, read-only, for 30 support agents. Eval: 150 questions, 91% graded correct by two humans. Kill switch exists.",
+      "expectations": [
+        "Call is SHIP or SHIP WITH CONDITIONS",
+        "Risk surface shows read-only tools on trusted content",
+        "Does not invent blockers that don't apply"
+      ]
+    }
+  ]
+}

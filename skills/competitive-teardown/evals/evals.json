@@ -1,0 +1,24 @@
+{
+  "skill": "competitive-teardown",
+  "cases": [
+    {
+      "id": "named-competitors",
+      "prompt": "We sell a scheduling tool for dental clinics. Do a teardown of our top competitors so I can decide on pricing.",
+      "expectations": [
+        "Identifies real competitors in dental scheduling and includes non-product alternatives",
+        "Pricing and packaging section has sources and an as-of date, or says 'Not public'",
+        "Recommendations focus on the pricing decision",
+        "States where we lose, not only where we win"
+      ]
+    },
+    {
+      "id": "no-web",
+      "prompt": "Compare Notion and Confluence for a 200-person engineering org. (No web access in this session.)",
+      "expectations": [
+        "States the analysis is from general knowledge and marks facts like pricing to verify",
+        "Compares on buying criteria that matter for the org (permissions, Jira integration, scale, admin)",
+        "Does not present prices as current facts without a caveat"
+      ]
+    }
+  ]
+}

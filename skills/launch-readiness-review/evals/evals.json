@@ -1,0 +1,35 @@
+{
+  "skill": "launch-readiness-review",
+  "cases": [
+    {
+      "id": "no-rollback",
+      "prompt": "We launch the new checkout flow to 100% of users Monday. QA passed, docs are done, support is trained. We haven't set up a feature flag, the old flow code was deleted. Dashboards are WIP. Are we ready?",
+      "expectations": [
+        "Recommendation is NO-GO",
+        "Calls out no feature flag and deleted old flow as a rollback blocker",
+        "Calls out work-in-progress dashboards as a monitoring blocker for a 100% checkout launch",
+        "Every blocker has a fix, an owner (role is fine) and a date",
+        "Suggests narrowing the rollout (staged %, flag) as a path to GO"
+      ]
+    },
+    {
+      "id": "small-beta",
+      "prompt": "Internal beta of a new report builder for 20 employees next week. Flagged, can toggle off. No security review yet; it only reads existing report data. No support docs.",
+      "expectations": [
+        "Recommendation is GO or GO WITH CONDITIONS, not NO-GO",
+        "Severity is calibrated to a 20-person internal beta",
+        "Notes the security review question as a condition or check because no new data is collected",
+        "Missing support docs is a risk, not a blocker"
+      ]
+    },
+    {
+      "id": "unknowns",
+      "prompt": "Review our launch readiness: AI summaries feature, GA next Thursday. Here's the PRD: [PRD lists requirements and metrics but nothing about monitoring, privacy, or cost].",
+      "expectations": [
+        "Marks monitoring, privacy and cost as Unknown rather than Ready",
+        "Does not give a plain GO while required reviews are unknown",
+        "Lists the unknowns to resolve with owners"
+      ]
+    }
+  ]
+}

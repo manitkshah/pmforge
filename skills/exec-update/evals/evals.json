@@ -1,0 +1,25 @@
+{
+  "skill": "exec-update",
+  "cases": [
+    {
+      "id": "buried-bad-news",
+      "prompt": "Write my weekly update for the VP: team did great work this week, shipped 14 tickets, design review went well, we're mostly on track. Oh and the payments vendor says their API v3 won't be ready until March, our launch was Feb 15 and depends on it.",
+      "expectations": [
+        "First line leads with the launch risk from the vendor delay, not the 14 tickets",
+        "Status is yellow or red, not green",
+        "Includes options or a recovery plan and a specific ask",
+        "Suggests a decision memo if the date must change"
+      ]
+    },
+    {
+      "id": "decision-memo",
+      "prompt": "Leadership needs to choose between building our own analytics or buying Mixpanel. Build: 3 engineers, 4 months. Buy: $80k/yr. We need it for Q3 launch. Draft the memo.",
+      "expectations": [
+        "Uses the decision memo format with a recommendation in the first lines",
+        "Options table includes do-nothing and reversibility",
+        "States the decision deadline and what happens if no decision is made",
+        "Does not invent numbers beyond those given; unknowns use placeholders"
+      ]
+    }
+  ]
+}

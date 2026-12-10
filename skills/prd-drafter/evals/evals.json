@@ -1,0 +1,37 @@
+{
+  "skill": "prd-drafter",
+  "cases": [
+    {
+      "id": "thin-input",
+      "prompt": "Write a PRD for letting users export their dashboard to PDF. Just draft it, I'll fill gaps later.",
+      "expectations": [
+        "Drafts without asking questions, because the user said to",
+        "Problem section contains no solution words",
+        "Has an Assumptions section listing what was inferred",
+        "Contains no invented numbers: metrics use placeholders or [Assumption] labels",
+        "Every P0 requirement has acceptance criteria",
+        "Lists at least 3 non-goals",
+        "Launch plan covers rollout and rollback"
+      ]
+    },
+    {
+      "id": "rich-notes",
+      "prompt": "Turn these notes into a PRD: 'Churn interviews (n=14): 9 said onboarding took too long. Median time to first report is 6 days (Amplitude). Goal: cut to 1 day by Q3. Eng: 2 devs for 6 weeks. Can't touch billing.'",
+      "expectations": [
+        "Uses the 9 of 14 interview figure labeled [Customer] and the 6-day median labeled [Data]",
+        "Primary metric is time to first report with baseline 6 days and target 1 day by Q3",
+        "Billing changes appear as a non-goal or constraint",
+        "Scope fits 2 engineers for 6 weeks or flags that it doesn't",
+        "Includes at least one guardrail metric"
+      ]
+    },
+    {
+      "id": "should-ask",
+      "prompt": "I need a PRD.",
+      "expectations": [
+        "Asks at most 3 questions in one message before drafting",
+        "One question asks who the user is and what problem they have"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pmforge",
+  "version": "0.1.0",
+  "description": "Agent skills for product managers: PRDs, launch and agent readiness reviews, interview synthesis, metrics reviews, sizing, prioritization, competitive teardowns, AI specs, exec updates and pre-mortems.",
+  "author": {"name": "Manit Shah"},
+  "repository": "https://github.com/manitkshah/pmforge",
+  "license": "MIT",
+  "keywords": ["product-management", "skills", "prd", "launch", "metrics", "ai-evals"]
+}

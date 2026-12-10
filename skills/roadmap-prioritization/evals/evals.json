@@ -1,0 +1,25 @@
+{
+  "skill": "roadmap-prioritization",
+  "cases": [
+    {
+      "id": "capacity-and-dependencies",
+      "prompt": "Prioritize references/items-example.csv for next quarter. Goal: grow paid conversion. We have 20 person-weeks.",
+      "files": ["references/items-example.csv"],
+      "expectations": [
+        "SSO is placed first as a must-do despite a low RICE score",
+        "The billing dashboard is not placed before usage-based billing",
+        "AI report summaries is treated as a test first because confidence is 40%",
+        "The Now list fits within 20 person-weeks",
+        "Has a 'Not doing' section and a judgment-calls table explaining overrides"
+      ]
+    },
+    {
+      "id": "no-goal",
+      "prompt": "Rank these: dark mode, Salesforce integration, mobile app, API rate-limit increase, better search.",
+      "expectations": [
+        "Asks for the goal and capacity, or states assumed ones clearly before ranking",
+        "Labels estimated reach and effort as assumptions"
+      ]
+    }
+  ]
+}

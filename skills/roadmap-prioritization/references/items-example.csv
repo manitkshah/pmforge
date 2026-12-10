@@ -1,0 +1,8 @@
+item,reach,impact,confidence,effort,must_do,depends_on
+SSO for enterprise accounts,300,2,80%,6,yes,
+Onboarding checklist,4000,1,80%,3,,
+Usage-based billing,1200,2,50%,10,,
+Billing dashboard for admins,1200,1,80%,4,,Usage-based billing
+AI report summaries,2500,2,40%,8,,
+Faster CSV import,1800,0.5,100%,2,,
+Slack alerts,900,1,80%,2,,

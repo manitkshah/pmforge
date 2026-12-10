@@ -1,0 +1,35 @@
+{
+  "skill": "metrics-review",
+  "cases": [
+    {
+      "id": "channel-drop",
+      "prompt": "Write the weekly metrics review for evals/signups.csv. Nothing shipped last week. Marketing changed the paid search budget on Nov 23.",
+      "files": ["evals/signups.csv"],
+      "expectations": [
+        "Headline: signups down about 17% week over week, flagged as real (well outside the normal range)",
+        "Attributes most of the drop (about 84%) to the paid channel using the segment breakdown",
+        "Connects the paid drop to the paid search budget change as a hypothesis with confidence, not a certainty",
+        "Notes organic and referral are within their normal range",
+        "Activation rate stays about 40%, so the drop is volume, not activation quality",
+        "Ends with a decision or next step with an owner"
+      ]
+    },
+    {
+      "id": "noise",
+      "prompt": "DAU went from 10,240 to 10,010 this week. Last 8 weeks: 10,100, 9,950, 10,300, 10,050, 10,200, 9,900, 10,180, 10,240. Should I be worried?",
+      "expectations": [
+        "Calls the move noise: about -2%, inside the normal weekly swing",
+        "Shows the comparison to the trailing average or range",
+        "Does not invent a cause"
+      ]
+    },
+    {
+      "id": "step-change",
+      "prompt": "Conversion jumped from 2.1% to 3.4% overnight on Oct 3 and has stayed there. No launches that week. Mobile app released v5.2 on Oct 2 with a new analytics SDK.",
+      "expectations": [
+        "Raises an instrumentation or tracking change (new SDK) as the leading explanation",
+        "Recommends verifying with an independent source (orders, revenue, server logs) before celebrating"
+      ]
+    }
+  ]
+}

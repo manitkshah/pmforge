@@ -1,0 +1,33 @@
+{
+  "skill": "ai-feature-spec",
+  "cases": [
+    {
+      "id": "support-copilot",
+      "prompt": "Spec an AI assistant inside our helpdesk that drafts replies to customer tickets using our help center articles. Agents review before sending.",
+      "expectations": [
+        "Includes 5-10 input/expected-behavior examples, with at least 2 refusal or hand-off cases",
+        "Failure modes include unsupported claims and prompt injection from ticket content",
+        "Evaluation plan has a test set, graders and launch thresholds set before results",
+        "Has a cost and latency budget with per-ticket or per-agent cost",
+        "Keeps the human-in-the-loop review as a mitigation and measures acceptance/edit rate"
+      ]
+    },
+    {
+      "id": "agent-actions",
+      "prompt": "Write a spec for an agent that can issue refunds up to $500 from chat.",
+      "expectations": [
+        "Lists the refund tool with what it changes and requires confirmation or limits",
+        "Covers fraud and prompt-injection abuse as failure modes",
+        "Stakes rated high, with thresholds reflecting that",
+        "Rollout starts with a small cohort or a lower refund limit"
+      ]
+    },
+    {
+      "id": "not-ai",
+      "prompt": "Spec an AI feature that formats phone numbers users type into our signup form.",
+      "expectations": [
+        "Points out that a deterministic library or rule solves this better than a model"
+      ]
+    }
+  ]
+}

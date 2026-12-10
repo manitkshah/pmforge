@@ -1,0 +1,26 @@
+{
+  "skill": "opportunity-sizing",
+  "cases": [
+    {
+      "id": "bottom-up-with-ranges",
+      "prompt": "How big is the opportunity for a $49/month AI bookkeeping tool for US food trucks? I need it for a go/no-go on a 3-month prototype.",
+      "expectations": [
+        "Builds a bottom-up model: number of food trucks × share with the problem × price × 12",
+        "Gives low/base/high ranges, not a single number",
+        "Labels each factor with a source or as an assumption",
+        "SOM is built from go-to-market capacity or comparables, not a flat '1% of the market'",
+        "Names the 2 assumptions that drive the range and a cheap test for each",
+        "Ends with a verdict for the prototype decision"
+      ]
+    },
+    {
+      "id": "top-down-mismatch",
+      "prompt": "An analyst report says the 'AI in retail' market is $20B. We sell shelf-monitoring cameras to grocery chains. What's our TAM?",
+      "expectations": [
+        "Does not use the $20B figure as the TAM",
+        "Narrows to grocery shelf monitoring with a bottom-up estimate (stores × devices or price)",
+        "Explains the gap between the analyst figure and the bottom-up number"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[project]
+name = "pmforge"
+version = "0.1.0"
+description = "Agent skills for product managers"
+requires-python = ">=3.10"
+license = "MIT"
+optional-dependencies = { evals = ["anthropic>=0.75"], dev = ["pytest>=8", "ruff>=0.6"] }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

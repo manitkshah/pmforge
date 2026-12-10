@@ -1,0 +1,64 @@
+{
+  "name": "AI scheduling for independent US dental clinics",
+  "unit": "USD per year",
+  "layers": [
+    {
+      "name": "TAM",
+      "factors": [
+        {
+          "label": "US dental practices",
+          "low": 180000,
+          "base": 190000,
+          "high": 200000,
+          "source": "[cite: ADA practice counts]"
+        },
+        {
+          "label": "Scheduling software spend per practice per year",
+          "low": 1200,
+          "base": 2400,
+          "high": 3600,
+          "source": "[Assumption: $100-300/month from competitor pricing pages]"
+        }
+      ]
+    },
+    {
+      "name": "SAM",
+      "from": "TAM",
+      "factors": [
+        {
+          "label": "Share that are independent (not DSO-owned)",
+          "low": 0.65,
+          "base": 0.72,
+          "high": 0.78,
+          "source": "[cite: DSO affiliation share]"
+        },
+        {
+          "label": "Share open to switching in 3 years",
+          "low": 0.2,
+          "base": 0.3,
+          "high": 0.4,
+          "source": "[Assumption: test with 20 practice calls]"
+        }
+      ]
+    },
+    {
+      "name": "SOM",
+      "factors": [
+        {
+          "label": "Practices won over 3 years (capacity: 2 reps x 40-80 deals/yr, plus self-serve)",
+          "low": 200,
+          "base": 360,
+          "high": 600,
+          "source": "[Assumption: sales capacity plan]"
+        },
+        {
+          "label": "Annual contract value per practice",
+          "low": 1800,
+          "base": 2400,
+          "high": 3000,
+          "source": "[Assumption: priced at the market midpoint]"
+        }
+      ]
+    }
+  ]
+}
