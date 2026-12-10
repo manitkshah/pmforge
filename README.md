@@ -12,6 +12,10 @@ opportunity, prioritizing a roadmap, reviewing an AI agent before it ships, and 
 the truth. Each skill encodes what a senior PM checks, not just a template, and each ships with
 eval cases that define what a good answer is.
 
+[![Watch the 2-minute demo]](https://github.com/user-attachments/assets/bea6a9b4-fa6a-4593-bb4c-e1d32de613c4)
+
+
+
 ## At a glance
 
 | | |
