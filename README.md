@@ -12,6 +12,8 @@ opportunity, prioritizing a roadmap, reviewing an AI agent before it ships, and 
 the truth. Each skill encodes what a senior PM checks, not just a template, and each ships with
 eval cases that define what a good answer is.
 
+[![Watch the 2-minute demo](docs/media/demo-poster.jpg)](docs/media/pmforge-demo.mp4)
+
 ## At a glance
 
 | | |
@@ -21,6 +23,7 @@ eval cases that define what a good answer is.
 | **Solution** | 11 skills, each a workflow plus a quality bar, with templates loaded on demand and Python helpers for the arithmetic. |
 | **Status** | v0.1. CI checks every skill's structure and links, tests the scripts, and builds installable packages. |
 | **Evidence so far** | 26 eval cases with 103 graded expectations, built around the traps weak answers fall into. Results with and without the skills are [not yet published](#success-metrics-targets-vs-actuals). |
+| **Demo** | [2-minute video](docs/media/pmforge-demo.mp4): the pack, how a skill works, a NO-GO launch call, the arithmetic scripts, an agent review and the evals |
 | **Install** | Claude Code plugin, copy a folder, or upload a `.skill` file ([details](#install)). |
 
 ## The problem
